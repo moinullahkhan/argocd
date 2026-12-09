@@ -1,0 +1,21 @@
+﻿apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: moinkhan
+  namespace: moinkhan-app
+spec:
+  selector:
+    matchLabels:
+      app: moinkhan
+  template:
+    metadata:
+      labels:
+        app: moinkhan
+    spec:
+      containers:
+        - name: moinkhan
+          image: moinkhan:local
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8080
