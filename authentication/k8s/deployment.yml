@@ -4,6 +4,7 @@ metadata:
   name: moinkhan
   namespace: moinkhan-app
 spec:
+  replicas: 1
   selector:
     matchLabels:
       app: moinkhan
